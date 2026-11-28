@@ -125,9 +125,8 @@ I'm interested in connecting with developers, exploring interesting ideas, contr
 
 <p align="center">
   <a href="https://github.com/sh1shank"><strong>GitHub</strong></a> ·
-  <a href="https://linkedin.com/in/shashankmergu"><strong>GitHub</strong></a> ·
-  <a href="https://sh1shank.dev"><strong>Website</strong></a> ·
-  <a href="https://x.com/Sh1shank1"><strong>X</strong></a>
+  <a href="https://linkedin.com/in/shashankmergu"><strong>Linkedin</strong></a> ·
+  <a href="https://x.com/Sh1shank1"><strong>Twitter</strong></a>
 </p>
 
 <p align="center">
