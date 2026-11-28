@@ -1,124 +1,135 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · sh1shank</sub></p>
-<h1>Shashank</h1>
-<h2>Shashank Mergu</h2>
-<p>Mechanical Engineering student at NIT Calicut, concurrently pursuing an online B.Sc. in Data Science &amp; Applications from IIT Madras. Builds full-stack applications and AI-enabled tools with experience in PostgreSQL, Supabase, Firebase, APIs, and machine learning.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Kozhikode, Kerala, India</sub></p>
-<p><a href="https://github.com/sh1shank">GitHub</a> &nbsp;·&nbsp; <a href="https://sh1shank.dev">Website</a> &nbsp;·&nbsp; <a href="https://x.com/Sh1shank1">X</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/104988834?u=e5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9&amp;v=4" width="180" alt="Shashank GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Shashank Mergu · Attendrix – Academic Management Platform · Pytrix – AI-Powered Python Practice Platform · Hand Gesture Detection System using YOLOv8</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>18 repositories · 3 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>383 contributions · 81 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Mechanical Engineering student at NIT Calicut, concurrently pursuing an online B.Sc. in Data Science &amp; Applications from IIT Madras. Builds full-stack applications and AI-enabled tools with experience in PostgreSQL, Supabase, Firebase, APIs, and machine learning.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>18</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>383</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>12</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+# Shashank Mergu
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sh1shank&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104988834%3Fu%3De5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=sh1shank&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104988834%3Fu%3De5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Shashank GitHub proof metrics" />
-</picture>
+  <img src="https://avatars.githubusercontent.com/u/104988834?v=4" width="120" alt="Shashank's GitHub Avatar" />
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sh1shank&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104988834%3Fu%3De5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9%26v%3D4&repos=sh1shank%2Fattendrix%2Csh1shank%2FNITCmap2025%2Csh1shank%2FPytrix%2Csh1shank%2FCognia&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=sh1shank&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104988834%3Fu%3De5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9%26v%3D4&repos=sh1shank%2Fattendrix%2Csh1shank%2FNITCmap2025%2Csh1shank%2FPytrix%2Csh1shank%2FCognia&v=recruiter-projects-1&mode=dark" width="100%" alt="Shashank selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/SH1SHANK/attendrix">attendrix</a></h3>
-<p>Attendrix is a comprehensive academic management app featuring attendance tracking, study materials, assignments, exams, custom classes, and timetable</p>
-<p><sub>Dart · ⭐ 3 · 🍴 0</sub></p>
-<p><a href="https://github.com/SH1SHANK/attendrix">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/DuffyYT/NITCmap2025">NITCmap2025</a></h3><p>Map developed for Tathva 2025 events page</p><p><sub>Promela · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/SH1SHANK/Pytrix">Pytrix</a></h3><p>A serverless Python practice platform featuring local Pyodide execution, adaptive difficulty progression, and a privacy-first BYOK architecture built</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/SH1SHANK/Cognia">Cognia</a></h3><p>An AI toolkit that turns agents into teachers rather than code yapping machines</p><p><sub>Open source · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
+<h3 align="center">Building useful things with code, creativity, and curiosity.</h3>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sh1shank&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104988834%3Fu%3De5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=sh1shank&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104988834%3Fu%3De5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Shashank technology stack" />
-</picture>
+  Mechanical Engineering @ NIT Calicut · Data Science @ IIT Madras
 </p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>52% of public code</sub></td>
-<td width="20%" align="center"><strong>Dart</strong><br /><sub>36% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sh1shank&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104988834%3Fu%3De5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sh1shank&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104988834%3Fu%3De5bfd7fcd4b7bbbc4c73bc5fc7a8581b99ceb6b9%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Shashank contribution activity" />
-</picture>
+  <a href="https://github.com/sh1shank">GitHub</a> ·
+  <a href="https://sh1shank.dev">Website</a> ·
+  <a href="https://x.com/Sh1shank1">X</a>
 </p>
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/sh1shank">GitHub</a><br /><a href="https://sh1shank.dev">Website</a><br /><a href="https://x.com/Sh1shank1">X</a></td>
-</tr>
-</table>
+I'm **Shashank Mergu**, a Mechanical Engineering undergraduate at **NIT Calicut**, concurrently pursuing an online **B.Sc. in Data Science and Applications at IIT Madras**.
 
-## Experience
+I enjoy working at the intersection of software engineering, artificial intelligence, and product development. I build full-stack applications, developer tools, and AI-powered systems — taking ideas from problem identification and architecture to implementation and deployment.
 
-<table>
-<tr><td width="34%" valign="top"><b>Google Developer Student Club (GDSC) — App Developer Lead</b><br /><sub>2026 – Present</sub></td><td width="66%" valign="top"><ul><li>Leading app development initiatives, mentoring student developers, and contributing to developer community programs under GDSC NIT Calicut.</li></ul></td></tr>
-</table>
+I'm particularly interested in building products that solve real problems, exploring emerging technologies, and contributing to developer communities.
 
-<b>Education</b>
+**Currently:** Leading app development initiatives at GDSC NIT Calicut and building open-source projects.
 
-- B.Tech in Mechanical Engineering — National Institute of Technology Calicut, Kozhikode (2024 – Present)
-- B.Sc in Data Science &amp; Applications — IIT Madras (Online) (2025 – Present)
+---
+
+## What I'm Building
+
+A selection of projects that reflect my interests in application development, AI, and engineering.
+
+### 01. Attendrix — Academic Management Platform
+
+[Repository](https://github.com/sh1shank/attendrix)
+
+An academic management application designed to simplify student life through a unified platform.
+
+- Attendance tracking and analytics with an 80% attendance requirement.
+- Timetable management and class check-ins.
+- Study materials, assignments, and examination management.
+- Custom classes, administrative controls, and academic utilities.
+
+**Tech:** Flutter · Dart · Firebase · Supabase
+
+### 02. Pytrix — AI-Powered Python Practice Platform
+
+[Repository](https://github.com/sh1shank/Pytrix)
+
+A serverless Python learning and practice platform designed to make programming practice more interactive and personalized.
+
+- Local Python execution powered by Pyodide.
+- Adaptive difficulty progression.
+- Bring Your Own Key (BYOK) architecture.
+- Privacy-first approach to AI-assisted learning.
+
+**Tech:** TypeScript · Pyodide · AI APIs
+
+### 03. NITC Map 2025
+
+[Repository](https://github.com/DuffyYT/NITCmap2025)
+
+An interactive campus mapping project developed for the Tathva 2025 events page at NIT Calicut.
+
+**Focus:** Interactive mapping · Campus navigation · Event experience
+
+### 04. Cognia — AI Learning Toolkit
+
+[Repository](https://github.com/sh1shank/Cognia)
+
+An AI toolkit built around a simple idea: AI agents should teach users to understand and solve problems rather than simply generate code.
+
+**Focus:** AI agents · Developer education · Intelligent learning tools
+
+### Other Exploration
+
+- **Hand Gesture Detection:** Computer vision project exploring real-time hand gesture recognition using YOLOv8.
+
+---
+
+## Technical Toolkit
+
+I work across application development, backend infrastructure, and machine learning.
+
+| Domain | Technologies |
+|---|---|
+| Languages | TypeScript, JavaScript, Dart, Python, Java |
+| Frontend & App Development | Flutter, FlutterFlow, HTML, CSS |
+| Backend & APIs | Supabase, Firebase, PostgreSQL, REST APIs |
+| AI & Machine Learning | YOLOv8, PyTorch, ONNX Runtime, Pyodide |
+| Tools & Platforms | Git, GitHub, Blender, Google Colab |
+
+---
+
+## Experience & Leadership
+
+### Google Developer Student Club — NIT Calicut
+**App Developer Lead** · 2026 – Present
+
+- Leading app development initiatives within the developer community.
+- Mentoring student developers and supporting collaborative projects.
+- Contributing to technical learning initiatives and developer community programs.
+
+---
+
+## Education
+
+**National Institute of Technology Calicut (NITC)**
+
+B.Tech — Mechanical Engineering  
+2024 – Present · Kozhikode, Kerala
+
+**Indian Institute of Technology Madras (IIT Madras)**
+
+B.Sc. — Data Science and Applications  
+2025 – Present · Online Degree Programme
+
+---
+
+## Let's Build Something
+
+I'm interested in connecting with developers, exploring interesting ideas, contributing to open-source projects, and collaborating on products that make a difference.
+
+<p align="center">
+  <a href="https://github.com/sh1shank"><strong>GitHub</strong></a> ·
+  <a href="https://linkedin.com/in/shashankmergu"><strong>GitHub</strong></a> ·
+  <a href="https://sh1shank.dev"><strong>Website</strong></a> ·
+  <a href="https://x.com/Sh1shank1"><strong>X</strong></a>
+</p>
+
+<p align="center">
+  <sub>Building, learning, and shipping — one project at a time.</sub>
+</p>
